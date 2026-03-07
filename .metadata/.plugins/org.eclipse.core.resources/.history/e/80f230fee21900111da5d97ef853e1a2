@@ -1,0 +1,11 @@
+Title: Login button does not respond
+Steps:
+1. Open login page
+2. Enter valid credentials
+3. Click login
+
+Expected:
+User logs in
+
+Actual:
+Nothing happens

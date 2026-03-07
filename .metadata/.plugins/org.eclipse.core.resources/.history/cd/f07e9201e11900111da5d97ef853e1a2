@@ -1,0 +1,25 @@
+package tests;
+
+import io.restassured.RestAssured;
+import io.restassured.response.Response;
+import org.testng.Assert;
+import org.testng.annotations.Test;
+
+public class ApiTest {
+
+	@Test
+	public void getPetByIdTest() {
+	    int petId = 1;
+
+	    Response response = RestAssured
+	            .given()
+	            .baseUri("https://petstore.swagger.io/v2")
+	            .when()
+	            .get("/pet/" + petId);
+
+	    System.out.println(response.getBody().asString());
+
+	    Assert.assertEquals(response.getStatusCode(), 200);
+	    Assert.assertTrue(response.getBody().asString().contains("\"id\":" + petId));
+	}
+}

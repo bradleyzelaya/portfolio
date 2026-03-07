@@ -1,0 +1,14 @@
+markdown id="qa_root_readme"
+
+# QA Portfolio
+
+This portfolio demonstrates:
+
+- Web automation with Playwright and Java
+- API testing with RestAssured and Java
+- Manual testing examples with test cases and bug reports
+
+Modules:
+1. WebAutomation_Playwright
+2. API_Testing
+3. Manual_Regression_Testing

@@ -1,0 +1,7 @@
+# Sample Bug Report
+Title: Login button not clickable
+Steps: 
+1. Go to login page
+2. Click login button
+Expected: User logs in
+Actual: Nothing happens

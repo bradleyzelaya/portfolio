@@ -1,0 +1,7 @@
+| Test Case ID | Title                       | Steps                                                                              | Expected Result               | Actual Result | Status | Priority |
+| ------------ | --------------------------- | ---------------------------------------------------------------------------------- | ----------------------------- | ------------- | ------ | -------- |
+| TC001        | Login with valid user       | 1. Open login page<br>2. Enter valid username and password<br>3. Click login       | User successfully logs in     | TBD           | TBD    | High     |
+| TC002        | Login with invalid password | 1. Open login page<br>2. Enter valid username and wrong password<br>3. Click login | Error message appears         | TBD           | TBD    | Medium   |
+| TC003        | Logout from application     | 1. Log in successfully<br>2. Click logout button                                   | User is logged out            | TBD           | TBD    | High     |
+| TC004        | Access restricted page      | 1. Navigate to restricted page without login                                       | Access denied message appears | TBD           | TBD    | High     |
+| TC005        | Password reset              | 1. Open login page<br>2. Click "Forgot Password"<br>3. Follow instructions         | Password reset email sent     | TBD           | TBD    | Medium   |

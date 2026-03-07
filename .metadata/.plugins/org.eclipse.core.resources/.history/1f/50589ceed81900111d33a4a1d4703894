@@ -1,0 +1,12 @@
+package tests;
+
+import io.restassured.RestAssured;
+import io.restassured.response.Response;
+
+public class ApiTest {
+    public static void main(String[] args) {
+        Response response = RestAssured.get("https://jsonplaceholder.typicode.com/posts/1");
+        System.out.println("Status code: " + response.getStatusCode());
+        System.out.println("Response body: " + response.getBody().asString());
+    }
+}
